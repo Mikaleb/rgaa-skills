@@ -1,5 +1,7 @@
 # RGAA 4.1.2 Digital Accessibility Skills for AI Agents
 
+[![skills.sh](https://skills.sh/b/Mikaleb/rgaa-skills)](https://skills.sh/Mikaleb/rgaa-skills)
+
 A comprehensive, production-grade library of digital accessibility (RGAA 4.1.2) audit and review skills tailored for AI agents (like Antigravity). This repository encapsulates the rules, checks, code examples, and assistances necessary to perform robust digital accessibility audits directly within the developer's environment.
 
 ---

@@ -1,0 +1,122 @@
+[
+  {
+    "query": "I need to run a complete digital accessibility audit on our public portal using the French RGAA 4.1.2 framework. Where should we start?",
+    "expected_skill": "rgaa",
+    "should_trigger": true,
+    "description": "Gateway query requesting a comprehensive RGAA audit across multiple components."
+  },
+  {
+    "query": "Pouvez-vous analyser les images de notre page d'accueil dans `Home.vue` pour s'assurer que les alternatives textuelles et les SVGs décoratifs respectent la thématique Images du RGAA ?",
+    "expected_skill": "rgaa-images",
+    "should_trigger": true,
+    "description": "Targeted request in French validating image text alternatives (Theme 1)."
+  },
+  {
+    "query": "Audit the `<iframe>` embedding of our custom dashboard in `DashboardView.vue` to check if the iframe title is present and accessible.",
+    "expected_skill": "rgaa-frames",
+    "should_trigger": true,
+    "description": "Audit request targeting iframe/frame elements and their titles (Theme 2)."
+  },
+  {
+    "query": "Check the colors in our `theme.css` to verify if the text-to-background contrast ratio meets the 4.5:1 and 3:1 RGAA compliance thresholds.",
+    "expected_skill": "rgaa-colors",
+    "should_trigger": true,
+    "description": "Verification of contrast ratios and color-only cues (Theme 3)."
+  },
+  {
+    "query": "We have an HTML5 `<video>` player in `Tutorial.vue` with custom controls. Can you review if it complies with the RGAA multimedia criteria including subtitles, transcriptions, and audio descriptions?",
+    "expected_skill": "rgaa-multimedia",
+    "should_trigger": true,
+    "description": "Auditing audio/video assets for accessibility alternatives (Theme 4)."
+  },
+  {
+    "query": "Validate our data grid implementation in `ProductTable.vue` to ensure headers (`<th>`), scopes, and captions are correctly defined for screen reader users.",
+    "expected_skill": "rgaa-tables",
+    "should_trigger": true,
+    "description": "Checking compliance and structure of complex or simple data tables (Theme 5)."
+  },
+  {
+    "query": "Are the links inside our footer in `Footer.vue` compliant? Make sure graphic buttons marked with `<a>` have distinct and descriptive text.",
+    "expected_skill": "rgaa-links",
+    "should_trigger": true,
+    "description": "Checking for distinct, descriptive link titles and graphic link text (Theme 6)."
+  },
+  {
+    "query": "Review the custom dropdown modal in `Dropdown.vue` using ARIA roles. We need to verify keyboard traps, arrow-key navigation, and state updates (`aria-expanded`).",
+    "expected_skill": "rgaa-scripts",
+    "should_trigger": true,
+    "description": "Scripting widget audit focusing on custom ARIA components and keyboard support (Theme 7)."
+  },
+  {
+    "query": "Check if our main template `index.html` has a valid DOCTYPE, matches the French language code (`lang=\"fr\"`), and changes its `<title>` dynamically during route transitions.",
+    "expected_skill": "rgaa-obligatory-elements",
+    "should_trigger": true,
+    "description": "Validating document metadata, language tags, and page titles (Theme 8)."
+  },
+  {
+    "query": "Review our heading hierarchy (`<h1>` to `<h6>`) and HTML5 semantic structural landmarks (`<main>`, `<nav>`, `<aside>`) in our main layout `AppLayout.vue`.",
+    "expected_skill": "rgaa-information-structure",
+    "should_trigger": true,
+    "description": "Evaluating heading order, document outline, and structural landmarks (Theme 9)."
+  },
+  {
+    "query": "Ensure the layout in `global.css` doesn't break when zoomed to 200%. Verify that no text is clipped, line-heights can be overridden, and font sizes reflow cleanly.",
+    "expected_skill": "rgaa-presentation",
+    "should_trigger": true,
+    "description": "Checking responsive presentation, user zooms, and visual reflow parameters (Theme 10)."
+  },
+  {
+    "query": "Audit the registration form in `RegisterForm.vue`. All fields must have descriptive labels (`<label for=\"...\">`), dynamic error helpers, and clear validation associations.",
+    "expected_skill": "rgaa-forms",
+    "should_trigger": true,
+    "description": "Reviewing input fields, labels, error messages, and validation groups (Theme 11)."
+  },
+  {
+    "query": "Do we have bypass links (skip-links) configured correctly for keyboard users? Check if sitemaps, navigation menus, and search mechanisms exist in `HeaderNav.vue`.",
+    "expected_skill": "rgaa-navigation",
+    "should_trigger": true,
+    "description": "Verifying bypass links, search utility, and alternative navigation pathways (Theme 12)."
+  },
+  {
+    "query": "Check our checkout session timeout warning modal in `TimeoutModal.vue`. Users must be able to extend their session limit or be warned before expiration under Theme 13.",
+    "expected_skill": "rgaa-consultation",
+    "should_trigger": true,
+    "description": "Ensuring session controls, flashing/moving content limitations, and user timeouts are compliant (Theme 13)."
+  },
+  {
+    "query": "How do I style a multi-step user checkout form layout using Tailwind CSS? Show me a beautiful gradient template with flexbox inputs.",
+    "expected_skill": "rgaa-forms",
+    "should_trigger": false,
+    "description": "Near-miss negative: CSS layout/styling query mentioning forms but having zero accessibility/RGAA auditing concerns."
+  },
+  {
+    "query": "Can you show me the exact ffmpeg commands to transcode an audio file from WAV to MP3 and extract subtitle tracks from an MP4 video?",
+    "expected_skill": "rgaa-multimedia",
+    "should_trigger": false,
+    "description": "Near-miss negative: Transcoding media files using CLI tools, unrelated to auditing accessibility alternatives."
+  },
+  {
+    "query": "Optimize this SQL query to retrieve and index a complex table structure of products joined with customer sales records under 100ms.",
+    "expected_skill": "rgaa-tables",
+    "should_trigger": false,
+    "description": "Near-miss negative: SQL database performance optimization query referencing tables."
+  },
+  {
+    "query": "How do I write a script in python to scrape a news website and download all high-resolution images to a local folder?",
+    "expected_skill": "rgaa-images",
+    "should_trigger": false,
+    "description": "Near-miss negative: Web scraping task referencing images and scripts, not related to accessibility audit."
+  },
+  {
+    "query": "Set up a standard Vue 3 router guard that redirects non-authenticated users back to the login route with redirect parameters.",
+    "expected_skill": "rgaa-scripts",
+    "should_trigger": false,
+    "description": "Near-miss negative: General programming/routing task mentioning router/scripts, unrelated to accessibility audits."
+  },
+  {
+    "query": "We need to prepare a VPAT report and check our software product against the US federal Section 508 guidelines. Can you help draft the checklist?",
+    "expected_skill": "rgaa",
+    "should_trigger": false,
+    "description": "Near-miss negative: Accessibility compliance task targeting US federal standard (Section 508), not the French RGAA framework."
+  }
+]
